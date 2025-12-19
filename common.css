@@ -89,7 +89,8 @@ body{
     opacity: 1;
 
 }
-/* 왼쪽 → 오른쪽 */
+
+/* 왼쪽  오른쪽 이동 */
 .back-to-position.to-right{
     transform: translateX(-150px);  /* 원래 자리에서 약간 옆으로 */
 }
